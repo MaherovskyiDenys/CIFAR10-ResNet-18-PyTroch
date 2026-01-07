@@ -1,0 +1,38 @@
+Epoch 0 | Time: 0:01:32.002039 | Train Loss: 1.9139 | Test Loss: 1.6346 | Train Acc: 30.88% | Test Acc: 41.02% | Gaps: 0.2793 / ~10.14% | Learning rate: 0.100000
+Epoch 2 | Time: 0:04:34.502016 | Train Loss: 1.1728 | Test Loss: 1.0280 | Train Acc: 57.72% | Test Acc: 62.85% | Gaps: 0.1448 / ~5.13% | Learning rate: 0.100000
+Epoch 4 | Time: 0:07:37.256734 | Train Loss: 0.8556 | Test Loss: 0.8055 | Train Acc: 69.91% | Test Acc: 72.45% | Gaps: 0.0501 / ~2.54% | Learning rate: 0.100000
+Epoch 6 | Time: 0:10:40.028881 | Train Loss: 0.6651 | Test Loss: 0.8350 | Train Acc: 76.98% | Test Acc: 73.30% | Gaps: 0.1700 / ~3.68% | Learning rate: 0.100000
+Epoch 8 | Time: 0:13:43.153525 | Train Loss: 0.5911 | Test Loss: 0.6157 | Train Acc: 79.77% | Test Acc: 78.62% | Gaps: 0.0246 / ~1.15% | Learning rate: 0.100000
+Epoch 10 | Time: 0:16:47.102593 | Train Loss: 0.4353 | Test Loss: 0.5177 | Train Acc: 85.05% | Test Acc: 82.51% | Gaps: 0.0824 / ~2.54% | Learning rate: 0.050000 - LR
+Epoch 12 | Time: 0:19:50.267966 | Train Loss: 0.3999 | Test Loss: 0.4699 | Train Acc: 86.06% | Test Acc: 83.60% | Gaps: 0.0700 / ~2.46% | Learning rate: 0.050000
+
+Epoch 14 | Time: 0:22:53.391171 | Train Loss: 0.3861 | Test Loss: 0.5565 | Train Acc: 86.75% | Test Acc: 81.33% | Gaps: 0.1704 / ~5.42% | Learning rate: 0.050000
+
+Epoch 16 | Time: 0:25:56.350216 | Train Loss: 0.3702 | Test Loss: 0.4700 | Train Acc: 87.22% | Test Acc: 83.99% | Gaps: 0.0997 / ~3.23% | Learning rate: 0.050000
+Epoch 18 | Time: 0:28:59.675156 | Train Loss: 0.3540 | Test Loss: 0.3906 | Train Acc: 87.78% | Test Acc: 86.62% | Gaps: 0.0366 / ~1.16% | Learning rate: 0.050000
+Epoch 20 | Time: 0:32:02.646042 | Train Loss: 0.3425 | Test Loss: 0.3736 | Train Acc: 88.28% | Test Acc: 87.74% | Gaps: 0.0312 / ~0.54% | Learning rate: 0.050000
+Epoch 22 | Time: 0:35:06.183488 | Train Loss: 0.3286 | Test Loss: 0.4097 | Train Acc: 88.54% | Test Acc: 86.70% | Gaps: 0.0811 / ~1.84% | Learning rate: 0.050000
+Epoch 24 | Time: 0:38:09.125809 | Train Loss: 0.3208 | Test Loss: 0.4758 | Train Acc: 88.99% | Test Acc: 85.09% | Gaps: 0.1550 / ~3.90% | Learning rate: 0.050000
+Epoch 26 | Time: 0:41:12.266401 | Train Loss: 0.3118 | Test Loss: 0.3632 | Train Acc: 89.44% | Test Acc: 87.96% | Gaps: 0.0514 / ~1.48% | Learning rate: 0.050000
+Epoch 28 | Time: 0:44:14.823604 | Train Loss: 0.2987 | Test Loss: 0.3578 | Train Acc: 89.86% | Test Acc: 88.39% | Gaps: 0.0591 / ~1.47% | Learning rate: 0.050000
+Epoch 30 | Time: 0:47:17.605086 | Train Loss: 0.1989 | Test Loss: 0.2594 | Train Acc: 93.15% | Test Acc: 91.43% | Gaps: 0.0604 / ~1.72% | Learning rate: 0.025000 - LR
+
+Epoch 32 | Time: 0:50:20.312424 | Train Loss: 0.1764 | Test Loss: 0.2645 | Train Acc: 94.05% | Test Acc: 91.41% | Gaps: 0.0881 / ~2.64% | Learning rate: 0.025000
+Epoch 34 | Time: 0:53:23.075694 | Train Loss: 0.1790 | Test Loss: 0.2925 | Train Acc: 93.90% | Test Acc: 90.57% | Gaps: 0.1135 / ~3.33% | Learning rate: 0.025000
+Epoch 36 | Time: 0:56:26.399544 | Train Loss: 0.1830 | Test Loss: 0.3044 | Train Acc: 93.69% | Test Acc: 90.23% | Gaps: 0.1214 / ~3.46% | Learning rate: 0.025000
+Epoch 38 | Time: 0:59:29.376710 | Train Loss: 0.1806 | Test Loss: 0.2947 | Train Acc: 93.69% | Test Acc: 90.18% | Gaps: 0.1141 / ~3.51% | Learning rate: 0.025000
+Epoch 40 | Time: 1:02:39.858530 | Train Loss: 0.1737 | Test Loss: 0.3117 | Train Acc: 93.98% | Test Acc: 89.96% | Gaps: 0.1380 / ~4.02% | Learning rate: 0.025000
+Epoch 42 | Time: 1:05:47.840515 | Train Loss: 0.1758 | Test Loss: 0.3395 | Train Acc: 93.97% | Test Acc: 89.15% | Gaps: 0.1636 / ~4.82% | Learning rate: 0.025000
+Epoch 44 | Time: 1:08:57.420213 | Train Loss: 0.1801 | Test Loss: 0.3400 | Train Acc: 93.73% | Test Acc: 89.15% | Gaps: 0.1599 / ~4.58% | Learning rate: 0.025000
+Epoch 46 | Time: 1:12:05.510457 | Train Loss: 0.1702 | Test Loss: 0.3781 | Train Acc: 94.07% | Test Acc: 88.16% | Gaps: 0.2079 / ~5.91% | Learning rate: 0.025000
+Epoch 48 | Time: 1:15:14.868065 | Train Loss: 0.1767 | Test Loss: 0.2801 | Train Acc: 93.89% | Test Acc: 91.18% | Gaps: 0.1034 / ~2.71% | Learning rate: 0.025000
+Epoch 50 | Time: 1:18:23.235109 | Train Loss: 0.1024 | Test Loss: 0.2196 | Train Acc: 96.60% | Test Acc: 93.05% | Gaps: 0.1172 / ~3.55% | Learning rate: 0.012500 - LR
+Epoch 52 | Time: 1:21:29.430336 | Train Loss: 0.0813 | Test Loss: 0.2233 | Train Acc: 97.33% | Test Acc: 93.26% | Gaps: 0.1421 / ~4.07% | Learning rate: 0.012500
+Epoch 54 | Time: 1:24:38.138989 | Train Loss: 0.0781 | Test Loss: 0.2336 | Train Acc: 97.32% | Test Acc: 92.91% | Gaps: 0.1555 / ~4.41% | Learning rate: 0.012500
+Epoch 56 | Time: 1:27:47.257955 | Train Loss: 0.0771 | Test Loss: 0.2520 | Train Acc: 97.41% | Test Acc: 92.27% | Gaps: 0.1749 / ~5.14% | Learning rate: 0.012500
+Epoch 58 | Time: 1:30:55.474375 | Train Loss: 0.0758 | Test Loss: 0.2567 | Train Acc: 97.47% | Test Acc: 92.12% | Gaps: 0.1809 / ~5.35% | Learning rate: 0.012500
+Epoch 60 | Time: 1:34:03.926874 | Train Loss: 0.0795 | Test Loss: 0.2775 | Train Acc: 97.35% | Test Acc: 91.68% | Gaps: 0.1980 / ~5.67% | Learning rate: 0.012500
+Epoch 62 | Time: 1:37:12.334885 | Train Loss: 0.0835 | Test Loss: 0.2483 | Train Acc: 97.16% | Test Acc: 92.55% | Gaps: 0.1648 / ~4.61% | Learning rate: 0.012500
+Epoch 64 | Time: 1:40:20.646062 | Train Loss: 0.0867 | Test Loss: 0.2559 | Train Acc: 97.09% | Test Acc: 92.37% | Gaps: 0.1691 / ~4.72% | Learning rate: 0.012500
+Epoch 66 | Time: 1:43:29.192820 | Train Loss: 0.0399 | Test Loss: 0.2003 | Train Acc: 98.79% | Test Acc: 94.11% | Gaps: 0.1604 / ~4.68% | Learning rate: 0.006250 - LR
+Epoch 68 | Time: 1:46:37.706856 | Train Loss: 0.0339 | Test Loss: 0.2101 | Train Acc: 98.89% | Test Acc: 94.03% | Gaps: 0.1762 / ~4.86% | Learning rate: 0.006250
